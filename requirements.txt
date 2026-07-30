@@ -1,0 +1,18 @@
+# Tested with Python 3.10 and CUDA 12.x.
+torch==2.1.2
+torchvision==0.16.2
+transformers==4.37.2
+tokenizers==0.15.1
+huggingface-hub==0.36.2
+accelerate==0.21.0
+datasets==2.16.1
+Pillow==10.4.0
+tqdm==4.67.3
+packaging==26.0
+sentencepiece==0.1.99
+shortuuid==1.0.13
+einops==0.6.1
+einops-exts==0.0.4
+timm==0.6.13
+numpy==1.26.4
+scikit-learn==1.2.2
