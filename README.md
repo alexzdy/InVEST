@@ -1,4 +1,4 @@
-# AAAI 2027 | InVEST: Steering from Internal Visual Evidence to Mitigate Hallucinations in Large Vision-Language Models
+# 🎉 AAAI 2027 | InVEST: Steering from Internal Visual Evidence to Mitigate Hallucinations in Large Vision-Language Models
 
 This repository contains the code needed to reproduce the
 InVEST. InVEST is training-free: it constructs
