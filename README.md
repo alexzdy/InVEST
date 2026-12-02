@@ -1,7 +1,7 @@
-# InVEST: Minimal Anonymous Reproduction
+# InVEST: AAAI 2027
 
-This anonymous repository contains the minimal code needed to reproduce the
-InVEST result on MME with LLaVA-1.5-7B. InVEST is training-free: it constructs
+This repository contains the code needed to reproduce the
+InVEST. InVEST is training-free: it constructs
 visual evidence from the current image--instruction pair and performs bounded,
 event-triggered hidden-state repair during one multimodal prefill and native
 KV-cached decoding.
